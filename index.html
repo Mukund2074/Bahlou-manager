@@ -151,7 +151,7 @@
                         class="mono-font text-[9px] text-nothingGray uppercase tracking-wider shrink-0 mr-1">PORTAL:</span>
                     <button onclick="selectCategory('all', this)"
                         class="category-btn mono-font text-[10px] sm:text-xs bg-nothingRed text-black font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-[4px] transition whitespace-nowrap">
-                        ALL (13)
+                        ALL (14)
                     </button>
                     <button onclick="selectCategory('super-admin', this)"
                         class="category-btn mono-font text-[10px] sm:text-xs bg-nothingBlack hover:bg-nothingCardHover text-nothingLightGray border border-nothingBorder hover:border-nothingBorderHover font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-[4px] transition whitespace-nowrap">
@@ -163,11 +163,11 @@
                     </button>
                     <button onclick="selectCategory('marketplace', this)"
                         class="category-btn mono-font text-[10px] sm:text-xs bg-nothingBlack hover:bg-nothingCardHover text-nothingLightGray border border-nothingBorder hover:border-nothingBorderHover font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-[4px] transition whitespace-nowrap">
-                        03/MARKETPLACE (5)
+                        03/MARKETPLACE (3)
                     </button>
                     <button onclick="selectCategory('iframe-integration', this)"
                         class="category-btn mono-font text-[10px] sm:text-xs bg-nothingBlack hover:bg-nothingCardHover text-nothingLightGray border border-nothingBorder hover:border-nothingBorderHover font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-[4px] transition whitespace-nowrap">
-                        04/IFRAME (1)
+                        04/IFRAME (4)
                     </button>
                 </div>
 
@@ -182,12 +182,12 @@
                     <button onclick="selectEnv('production', this)"
                         class="env-filter-btn mono-font text-[10px] sm:text-xs bg-nothingBlack hover:bg-nothingCardHover text-white border border-neutral-700 hover:border-neutral-500 font-bold uppercase tracking-wider px-3 py-1 rounded-[4px] transition whitespace-nowrap flex items-center gap-1.5">
                         <span class="w-1.5 h-1.5 rounded-full bg-nothingRed"></span>
-                        PRODUCTION (5)
+                        PRODUCTION (4)
                     </button>
                     <button onclick="selectEnv('development', this)"
                         class="env-filter-btn mono-font text-[10px] sm:text-xs bg-nothingBlack hover:bg-nothingCardHover text-neutral-300 border border-neutral-800 hover:border-neutral-600 font-bold uppercase tracking-wider px-3 py-1 rounded-[4px] transition whitespace-nowrap flex items-center gap-1.5">
                         <span class="w-1.5 h-1.5 rounded-full bg-neutral-400"></span>
-                        DEV & REFERENCES (8)
+                        DEV & REFERENCES (10)
                     </button>
                 </div>
             </div>
@@ -616,94 +616,6 @@
                     </div>
                 </div>
 
-                <!-- New Card: Beta Marketplace (beta.bahlou.dk) -->
-                <div class="site-card bg-nothingCard hover:bg-nothingCardHover border border-nothingBorder hover:border-nothingBorderHover hover:border-l-nothingRed hover:border-l-2 rounded-[18px] sm:rounded-[22px] p-5 flex flex-col justify-between gap-4 transition group cursor-pointer"
-                    data-category="marketplace" data-env="production"
-                    onclick="openLink('https://beta.bahlou.dk/', event)">
-                    <div class="flex flex-col gap-3">
-                        <div class="flex items-center justify-between">
-                            <span
-                                class="mono-font text-[9px] font-bold px-2 py-0.5 rounded-[3px] bg-neutral-900 text-neutral-300 border border-neutral-800 uppercase tracking-wider">
-                                PRODUCTION • CANARY
-                            </span>
-                            <span class="mono-font text-[9px] text-nothingGray">BETA MARKETPLACE</span>
-                        </div>
-                        <div>
-                            <h4
-                                class="font-bold text-base sm:text-lg text-white group-hover:text-nothingRed transition flex items-center justify-between">
-                                <span>Beta Marketplace</span>
-                                <i
-                                    class="fa-solid fa-arrow-up-right-from-square text-xs text-nothingGray group-hover:text-nothingRed transition"></i>
-                            </h4>
-                            <p class="text-xs text-nothingGray mt-1 leading-relaxed">
-                                Next-generation Bahlou marketplace preview environment with redesigned customer booking
-                                journey and updated search algorithms.
-                            </p>
-                        </div>
-                        <div
-                            class="mono-font text-[10px] bg-nothingBlack p-2 rounded-[4px] border border-nothingBorder text-neutral-300 flex items-center gap-2">
-                            <span>⚡</span>
-                            <span class="truncate">New Marketplace Canary: beta.bahlou.dk</span>
-                        </div>
-                    </div>
-                    <div class="flex items-center justify-between pt-3 border-t border-nothingBorder/60">
-                        <span
-                            class="mono-font text-[10px] text-nothingGray truncate max-w-[200px]">https://beta.bahlou.dk/</span>
-                        <div class="flex items-center gap-1.5" onclick="event.stopPropagation()">
-                            <button onclick="previewModal('https://beta.bahlou.dk/', 'Beta Marketplace', event)"
-                                title="Preview"
-                                class="w-7 h-7 bg-nothingBlack hover:bg-nothingRed hover:text-black text-nothingLightGray rounded-[4px] border border-nothingBorder flex items-center justify-center transition text-xs">
-                                <i class="fa-solid fa-eye"></i>
-                            </button>
-                            <button onclick="copyUrl('https://beta.bahlou.dk/', event)" title="Copy URL"
-                                class="w-7 h-7 bg-nothingBlack hover:bg-nothingRed hover:text-black text-nothingLightGray rounded-[4px] border border-nothingBorder flex items-center justify-center transition text-xs">
-                                <i class="fa-regular fa-copy"></i>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 11 -->
-                <div class="site-card bg-nothingCard hover:bg-nothingCardHover border border-nothingBorder hover:border-nothingBorderHover hover:border-l-nothingRed hover:border-l-2 rounded-[18px] sm:rounded-[22px] p-5 flex flex-col justify-between gap-4 transition group cursor-pointer"
-                    data-category="marketplace" data-env="development"
-                    onclick="openLink('https://mp-dev.fiind.app/', event)">
-                    <div class="flex flex-col gap-3">
-                        <div class="flex items-center justify-between">
-                            <span
-                                class="mono-font text-[9px] font-bold px-2 py-0.5 rounded-[3px] bg-neutral-900 text-neutral-300 border border-neutral-800 uppercase tracking-wider">
-                                DEVELOPMENT
-                            </span>
-                            <span class="mono-font text-[9px] text-nothingGray">FIIND SUBDOMAIN</span>
-                        </div>
-                        <div>
-                            <h4
-                                class="font-bold text-base sm:text-lg text-white group-hover:text-nothingRed transition flex items-center justify-between">
-                                <span>Marketplace Dev (MP-Dev)</span>
-                                <i
-                                    class="fa-solid fa-arrow-up-right-from-square text-xs text-nothingGray group-hover:text-nothingRed transition"></i>
-                            </h4>
-                            <p class="text-xs text-nothingGray mt-1 leading-relaxed">
-                                Active engineering testbed for consumer booking journeys, payments, and localization.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="flex items-center justify-between pt-3 border-t border-nothingBorder/60">
-                        <span
-                            class="mono-font text-[10px] text-nothingGray truncate max-w-[200px]">https://mp-dev.fiind.app/</span>
-                        <div class="flex items-center gap-1.5" onclick="event.stopPropagation()">
-                            <button onclick="previewModal('https://mp-dev.fiind.app/', 'Marketplace Dev', event)"
-                                title="Preview"
-                                class="w-7 h-7 bg-nothingBlack hover:bg-nothingRed hover:text-black text-nothingLightGray rounded-[4px] border border-nothingBorder flex items-center justify-center transition text-xs">
-                                <i class="fa-solid fa-eye"></i>
-                            </button>
-                            <button onclick="copyUrl('https://mp-dev.fiind.app/', event)" title="Copy URL"
-                                class="w-7 h-7 bg-nothingBlack hover:bg-nothingRed hover:text-black text-nothingLightGray rounded-[4px] border border-nothingBorder flex items-center justify-center transition text-xs">
-                                <i class="fa-regular fa-copy"></i>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
                 <!-- Card 12 -->
                 <div class="site-card bg-nothingCard hover:bg-nothingCardHover border border-nothingBorder hover:border-nothingBorderHover hover:border-l-nothingRed hover:border-l-2 rounded-[18px] sm:rounded-[22px] p-5 flex flex-col justify-between gap-4 transition group cursor-pointer"
                     data-category="marketplace" data-env="development"
@@ -843,6 +755,126 @@
                             </button>
                             <button onclick="copyUrl('https://mukund2074.github.io/fiind-iframe/', event)"
                                 title="Copy URL"
+                                class="w-7 h-7 bg-nothingBlack hover:bg-nothingRed hover:text-black text-nothingLightGray rounded-[4px] border border-nothingBorder flex items-center justify-center transition text-xs">
+                                <i class="fa-regular fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="site-card bg-nothingCard hover:bg-nothingCardHover border border-nothingBorder hover:border-nothingBorderHover hover:border-l-nothingRed hover:border-l-2 rounded-[18px] sm:rounded-[22px] p-5 flex flex-col justify-between gap-4 transition group cursor-pointer"
+                    data-category="iframe-integration" data-env="development"
+                    onclick="openLink('https://inspectionmodule.lovable.app/', event)">
+                    <div class="flex flex-col gap-3">
+                        <div class="flex items-center justify-between">
+                            <span
+                                class="mono-font text-[9px] font-bold px-2 py-0.5 rounded-[3px] bg-neutral-900 text-neutral-300 border border-neutral-800 uppercase tracking-wider">
+                                DEMO
+                            </span>
+                            <span class="mono-font text-[9px] text-nothingGray"></span>
+                        </div>
+                        <div>
+                            <h4
+                                class="font-bold text-base sm:text-lg text-white group-hover:text-nothingRed transition flex items-center justify-between">
+                                <span>Inspection Module Demo</span>
+                                <i
+                                    class="fa-solid fa-arrow-up-right-from-square text-xs text-nothingGray group-hover:text-nothingRed transition"></i>
+                            </h4>
+                            <p class="text-xs text-nothingGray mt-1 leading-relaxed">
+                                Demo of the inspection module.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between pt-3 border-t border-nothingBorder/60">
+                        <span
+                            class="mono-font text-[10px] text-nothingGray truncate max-w-[200px]">https://inspectionmodule.lovable.app/</span>
+                        <div class="flex items-center gap-1.5" onclick="event.stopPropagation()">
+                            <button onclick="previewModal('https://inspectionmodule.lovable.app/', 'Inspection Module Demo', event)"
+                                title="Preview"
+                                class="w-7 h-7 bg-nothingBlack hover:bg-nothingRed hover:text-black text-nothingLightGray rounded-[4px] border border-nothingBorder flex items-center justify-center transition text-xs">
+                                <i class="fa-solid fa-eye"></i>
+                            </button>
+                            <button onclick="copyUrl('https://inspectionmodule.lovable.app/', event)" title="Copy URL"
+                                class="w-7 h-7 bg-nothingBlack hover:bg-nothingRed hover:text-black text-nothingLightGray rounded-[4px] border border-nothingBorder flex items-center justify-center transition text-xs">
+                                <i class="fa-regular fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="site-card bg-nothingCard hover:bg-nothingCardHover border border-nothingBorder hover:border-nothingBorderHover hover:border-l-nothingRed hover:border-l-2 rounded-[18px] sm:rounded-[22px] p-5 flex flex-col justify-between gap-4 transition group cursor-pointer"
+                    data-category="iframe-integration" data-env="development"
+                    onclick="openLink('https://glow-journal-booking-studio.lovable.app/apps?proto=cpr&lang=da', event)">
+                    <div class="flex flex-col gap-3">
+                        <div class="flex items-center justify-between">
+                            <span
+                                class="mono-font text-[9px] font-bold px-2 py-0.5 rounded-[3px] bg-neutral-900 text-neutral-300 border border-neutral-800 uppercase tracking-wider">
+                                DEMO
+                            </span>
+                            <span class="mono-font text-[9px] text-nothingGray"></span>
+                        </div>
+                        <div>
+                            <h4
+                                class="font-bold text-base sm:text-lg text-white group-hover:text-nothingRed transition flex items-center justify-between">
+                                <span>CPR Connect Demo</span>
+                                <i
+                                    class="fa-solid fa-arrow-up-right-from-square text-xs text-nothingGray group-hover:text-nothingRed transition"></i>
+                            </h4>
+                            <p class="text-xs text-nothingGray mt-1 leading-relaxed">
+                                Demo of the CPR Connect booking flow (Danish).
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between pt-3 border-t border-nothingBorder/60">
+                        <span
+                            class="mono-font text-[10px] text-nothingGray truncate max-w-[200px]">https://glow-journal-booking-studio.lovable.app/apps?proto=cpr&lang=da</span>
+                        <div class="flex items-center gap-1.5" onclick="event.stopPropagation()">
+                            <button onclick="previewModal('https://glow-journal-booking-studio.lovable.app/apps?proto=cpr&lang=da', 'CPR Connect Demo', event)"
+                                title="Preview"
+                                class="w-7 h-7 bg-nothingBlack hover:bg-nothingRed hover:text-black text-nothingLightGray rounded-[4px] border border-nothingBorder flex items-center justify-center transition text-xs">
+                                <i class="fa-solid fa-eye"></i>
+                            </button>
+                            <button onclick="copyUrl('https://glow-journal-booking-studio.lovable.app/apps?proto=cpr&lang=da', event)" title="Copy URL"
+                                class="w-7 h-7 bg-nothingBlack hover:bg-nothingRed hover:text-black text-nothingLightGray rounded-[4px] border border-nothingBorder flex items-center justify-center transition text-xs">
+                                <i class="fa-regular fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="site-card bg-nothingCard hover:bg-nothingCardHover border border-nothingBorder hover:border-nothingBorderHover hover:border-l-nothingRed hover:border-l-2 rounded-[18px] sm:rounded-[22px] p-5 flex flex-col justify-between gap-4 transition group cursor-pointer"
+                    data-category="iframe-integration" data-env="development"
+                    onclick="openLink('https://api.fiind.app/api/v3/connect/docs', event)">
+                    <div class="flex flex-col gap-3">
+                        <div class="flex items-center justify-between">
+                            <span
+                                class="mono-font text-[9px] font-bold px-2 py-0.5 rounded-[3px] bg-neutral-900 text-neutral-300 border border-neutral-800 uppercase tracking-wider">
+                                DOCS
+                            </span>
+                            <span class="mono-font text-[9px] text-nothingGray"></span>
+                        </div>
+                        <div>
+                            <h4
+                                class="font-bold text-base sm:text-lg text-white group-hover:text-nothingRed transition flex items-center justify-between">
+                                <span>BAHLOU Connect Docs</span>
+                                <i
+                                    class="fa-solid fa-arrow-up-right-from-square text-xs text-nothingGray group-hover:text-nothingRed transition"></i>
+                            </h4>
+                            <p class="text-xs text-nothingGray mt-1 leading-relaxed">
+                                API documentation for BAHLOU Connect (v3).
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between pt-3 border-t border-nothingBorder/60">
+                        <span
+                            class="mono-font text-[10px] text-nothingGray truncate max-w-[200px]">https://api.fiind.app/api/v3/connect/docs</span>
+                        <div class="flex items-center gap-1.5" onclick="event.stopPropagation()">
+                            <button onclick="previewModal('https://api.fiind.app/api/v3/connect/docs', 'BAHLOU Connect Docs', event)"
+                                title="Preview"
+                                class="w-7 h-7 bg-nothingBlack hover:bg-nothingRed hover:text-black text-nothingLightGray rounded-[4px] border border-nothingBorder flex items-center justify-center transition text-xs">
+                                <i class="fa-solid fa-eye"></i>
+                            </button>
+                            <button onclick="copyUrl('https://api.fiind.app/api/v3/connect/docs', event)" title="Copy URL"
                                 class="w-7 h-7 bg-nothingBlack hover:bg-nothingRed hover:text-black text-nothingLightGray rounded-[4px] border border-nothingBorder flex items-center justify-center transition text-xs">
                                 <i class="fa-regular fa-copy"></i>
                             </button>
